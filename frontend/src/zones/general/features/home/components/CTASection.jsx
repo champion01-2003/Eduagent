@@ -1,0 +1,3 @@
+import { ArrowUpRight, Sparkles } from "lucide-react";
+import { Link } from "react-router-dom";
+export default function CTASection(){return <section className="cta-section"><div className="container"><div className="cta-panel"><div className="cta-decoration">✳</div><span className="eyebrow">YOUR NEXT CHAPTER</span><h2>Ready to make learning<br/>feel a little more <em>like you?</em></h2><p>Start with a goal. We'll help you find the next step.</p><Link className="button button-light button-large" to="/register">Let's get started <ArrowUpRight size={17}/></Link><span className="cta-foot"><Sparkles size={14}/> Thoughtful tools for curious minds.</span></div></div></section>}
